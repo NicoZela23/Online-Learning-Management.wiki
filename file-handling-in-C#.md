@@ -5,7 +5,7 @@ Files contain input and output streams, for reading and writing data
 ## ¿how to read a file in C#?
 * System.IO
 the [System.IO](https://learn.microsoft.com/es-es/dotnet/api/system.io?view=net-8.0) namespace has several classes and types thet allow you to read and write to files.
-# some classes:
+### some classes:
 1. BinaryReader
 Reads primitive data types as binary values ​​in a specific encoding
 
