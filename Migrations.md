@@ -22,3 +22,23 @@ Whe need to define our `Dbset` for every entity worked so it need to follow this
 And finally inside the `OnModelCreating` method we need to add in the builder our configuration using this structure:
 
 > modelBuilder.ApplyConfiguration(new YourEntityConfiguration());
+
+## Migration Commands
+
+Now that everything is settep up in the codebase we need to enter the `Nuget Packet Manager Console`:
+![image](https://github.com/NicoZela23/Online-Learning-Management/assets/80793210/f3b5b3b4-8b8b-4162-b97e-cad8c2475913)
+
+It will display the packet manager console in the bottom part of our screns, inside this shell and after following the past steps you need to execute this two commands:
+
+`add-migration "NameOfyourMigrationAdded"`
+
+`update-database`
+
+One after the other. Following this steps your migrations will be ready in your database!
+
+## In case of update of the entity or Configuration?
+In this case you need to follow the same past steps, just make sure to put both commads
+
+`add-migration "NameOfWhatYouUpdateInTheMigration"`
+
+`update-database`
